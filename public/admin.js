@@ -1,4 +1,4 @@
-// Panel de administración de IO Display: pantallas y plantillas, avisos propios, noticias RSS,
+// Panel de administración de IO-Display: pantallas y plantillas, avisos propios, noticias RSS,
 // marca y mensaje urgente. Cada cambio se guarda en el servidor al momento; las TVs lo toman
 // en su próxima consulta.
 import { PLANTILLAS, TIPOS, zonasPorDefecto } from "./plantillas.js";

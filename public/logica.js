@@ -1,4 +1,4 @@
-// Lógica pura de IO Display: qué ve cada pantalla a partir de la configuración y el caché de noticias.
+// Lógica pura de IO-Display: qué ve cada pantalla a partir de la configuración y el caché de noticias.
 // No toca disco ni red, así la usan igual el servidor (Node) y la demo estática (navegador, GitHub Pages).
 
 export function recortar(txt, max) {

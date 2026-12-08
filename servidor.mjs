@@ -1,4 +1,4 @@
-// IO Display — servidor de cartelería digital (Node 18+, sin dependencias)
+// IO-Display — servidor de cartelería digital (Node 18+, sin dependencias)
 //   /tv/<pantalla>  lo que muestra cada TV: solo lectura, sin controles
 //   /admin          panel con clave: pantallas, plantillas, avisos, noticias RSS, marca
 // La vista previa del admin enmarca /tv: por eso se permite el mismo origen y nada más.
@@ -175,7 +175,7 @@ http
   })
   .listen(PUERTO, "0.0.0.0", () => {
     const ips = direccionesRed();
-    console.log(`IO Display`);
+    console.log(`IO-Display`);
     console.log(`  TV:    http://localhost:${PUERTO}/tv/<pantalla>` + ips.map((ip) => `  ·  http://${ip}:${PUERTO}/tv/<pantalla>`).join(""));
     console.log(`  Admin: http://localhost:${PUERTO}/admin`);
     if (infoClave.generada) console.log(`  Se generó una clave de admin nueva en ${infoClave.ruta}`);

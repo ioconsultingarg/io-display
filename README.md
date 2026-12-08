@@ -1,4 +1,4 @@
-# IO Display · Cartelería digital
+# IO-Display · Cartelería digital
 
 ![Licencia: todos los derechos reservados](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-b91c1c) ![No es open source](https://img.shields.io/badge/open%20source-no-b91c1c)
 
@@ -104,7 +104,7 @@ Las TVs consultan al servidor cada 20 segundos, así que los cambios se ven ense
 
 ## Bocetos de estilo
 
-En `/bocetos/` están los cuatro diseños que se compararon antes de construir IO Display, uno por cada skill de
+En `/bocetos/` están los cuatro diseños que se compararon antes de construir IO-Display, uno por cada skill de
 diseño: Diario de Informática (editorial), **Tablero de Informática (el elegido)**, Terminal (Anime.js, con los
 colores de IO Consulting) y Radar IT (aurora y bento). Sirven como referencia si un cliente quiere otra
 estética. Muestran las mismas noticias que las TVs; abiertos sueltos desde el disco, usan rss2json como

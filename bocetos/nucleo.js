@@ -1,6 +1,6 @@
 // Núcleo compartido de los bocetos de estilo (los 4 diseños que se compararon antes de elegir el Tablero).
 // Cada boceto solo dibuja; los datos salen de acá.
-//   - Servido por IO Display (/bocetos/...): usa /api/pantalla, la misma lista curada que ven las TVs.
+//   - Servido por IO-Display (/bocetos/...): usa /api/pantalla, la misma lista curada que ven las TVs.
 //   - En la demo de GitHub Pages: usa ../datos.json, que regenera GitHub Actions cada 30 minutos.
 //   - Abierto suelto desde el disco: baja los RSS por rss2json (respaldo parcial: no siempre responden todos).
 (function () {
@@ -91,7 +91,7 @@
     return { recientes, rotacion };
   }
 
-  // ---------- origen 1: el servidor de IO Display ----------
+  // ---------- origen 1: el servidor de IO-Display ----------
   async function desdeServidor() {
     const r = await fetch("../api/pantalla?vista=1", { cache: "no-store" });
     if (!r.ok) throw new Error("servidor " + r.status);
